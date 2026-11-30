@@ -13,7 +13,7 @@ EMAIL_PATTERN = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 # 8-701-123-45-67, 555.123.4567
 PHONE_PATTERN = re.compile(r"(?<![\w@])\+?\d(?:[\s\-.()]*\d){6,14}(?!\w)")
 
-EMAIL_TOKEN = "[EMAIL]"
+EMAIL_TOKEN = "[MAIL]"
 PHONE_TOKEN = "[PHONE]"
 
 
